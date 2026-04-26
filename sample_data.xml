@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<restaurant_data>
+  <customers>
+    <customer>
+      <customer_id>C001</customer_id>
+      <name>Ariana Wells</name>
+      <contact>555-0147</contact>
+    </customer>
+    <customer>
+      <customer_id>C002</customer_id>
+      <name>Leo Patel</name>
+      <contact>555-0289</contact>
+    </customer>
+    <customer>
+      <customer_id>C003</customer_id>
+      <name>Sofia Garcia</name>
+      <contact>555-0361</contact>
+    </customer>
+    <customer>
+      <customer_id>C004</customer_id>
+      <name>Noah Bennett</name>
+      <contact>555-0432</contact>
+    </customer>
+    <customer>
+      <customer_id>C005</customer_id>
+      <name>Maya Thompson</name>
+      <contact>555-0510</contact>
+    </customer>
+    <customer>
+      <customer_id>C006</customer_id>
+      <name>Ethan Carter</name>
+      <contact>555-0673</contact>
+    </customer>
+    <customer>
+      <customer_id>C007</customer_id>
+      <name>Luna Morris</name>
+      <contact>555-0788</contact>
+    </customer>
+    <customer>
+      <customer_id>C008</customer_id>
+      <name>Milo Reyes</name>
+      <contact>555-0844</contact>
+    </customer>
+    <customer>
+      <customer_id>C009</customer_id>
+      <name>Zoe Franklin</name>
+      <contact>555-0912</contact>
+    </customer>
+    <customer>
+      <customer_id>C010</customer_id>
+      <name>Jasper Young</name>
+      <contact>555-1057</contact>
+    </customer>
+    <customer>
+      <customer_id>C011</customer_id>
+      <name>Nora Hughes</name>
+      <contact>555-1168</contact>
+    </customer>
+    <customer>
+      <customer_id>C012</customer_id>
+      <name>Owen Price</name>
+      <contact>555-1239</contact>
+    </customer>
+  </customers>
+  <tables>
+    <table>
+      <table_id>1</table_id>
+      <capacity>4</capacity>
+      <is_available>true</is_available>
+    </table>
+    <table>
+      <table_id>2</table_id>
+      <capacity>4</capacity>
+      <is_available>false</is_available>
+    </table>
+    <table>
+      <table_id>3</table_id>
+      <capacity>2</capacity>
+      <is_available>true</is_available>
+    </table>
+    <table>
+      <table_id>4</table_id>
+      <capacity>6</capacity>
+      <is_available>false</is_available>
+    </table>
+    <table>
+      <table_id>5</table_id>
+      <capacity>2</capacity>
+      <is_available>true</is_available>
+    </table>
+    <table>
+      <table_id>6</table_id>
+      <capacity>4</capacity>
+      <is_available>true</is_available>
+    </table>
+    <table>
+      <table_id>7</table_id>
+      <capacity>4</capacity>
+      <is_available>false</is_available>
+    </table>
+    <table>
+      <table_id>8</table_id>
+      <capacity>8</capacity>
+      <is_available>true</is_available>
+    </table>
+    <table>
+      <table_id>9</table_id>
+      <capacity>2</capacity>
+      <is_available>true</is_available>
+    </table>
+    <table>
+      <table_id>10</table_id>
+      <capacity>6</capacity>
+      <is_available>false</is_available>
+    </table>
+  </tables>
+  <menu>
+    <item>
+      <name>Truffle Mushroom Risotto</name>
+      <price>18.50</price>
+    </item>
+    <item>
+      <name>Seared Salmon Bowl</name>
+      <price>21.00</price>
+    </item>
+    <item>
+      <name>Spicy Lamb Pita</name>
+      <price>15.75</price>
+    </item>
+    <item>
+      <name>Charred Broccoli Salad</name>
+      <price>11.25</price>
+    </item>
+    <item>
+      <name>Roasted Cauliflower Steak</name>
+      <price>14.50</price>
+    </item>
+    <item>
+      <name>Creme Brulee</name>
+      <price>8.75</price>
+    </item>
+    <item>
+      <name>Heritage Burger</name>
+      <price>16.00</price>
+    </item>
+    <item>
+      <name>Classic Margherita</name>
+      <price>13.40</price>
+    </item>
+    <item>
+      <name>Garlic Parmesan Fries</name>
+      <price>7.25</price>
+    </item>
+    <item>
+      <name>Citrus Shrimp Tacos</name>
+      <price>17.80</price>
+    </item>
+    <item>
+      <name>Vanilla Latte</name>
+      <price>5.20</price>
+    </item>
+    <item>
+      <name>Matcha Lemonade</name>
+      <price>6.10</price>
+    </item>
+  </menu>
+  <orders>
+    <order>
+      <order_id>O1001</order_id>
+      <customer_id>C001</customer_id>
+      <order_type>DineIn</order_type>
+      <table_id>2</table_id>
+      <items>
+        <item>
+          <name>Heritage Burger</name>
+          <price>16.00</price>
+        </item>
+        <item>
+          <name>Garlic Parmesan Fries</name>
+          <price>7.25</price>
+        </item>
+        <item>
+          <name>Vanilla Latte</name>
+          <price>5.20</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1002</order_id>
+      <customer_id>C002</customer_id>
+      <order_type>Delivery</order_type>
+      <delivery_address>932 Harbor Way</delivery_address>
+      <delivery_time>19:15</delivery_time>
+      <items>
+        <item>
+          <name>Seared Salmon Bowl</name>
+          <price>21.00</price>
+        </item>
+        <item>
+          <name>Citrus Shrimp Tacos</name>
+          <price>17.80</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1003</order_id>
+      <customer_id>C003</customer_id>
+      <order_type>Takeaway</order_type>
+      <items>
+        <item>
+          <name>Classic Margherita</name>
+          <price>13.40</price>
+        </item>
+        <item>
+          <name>Matcha Lemonade</name>
+          <price>6.10</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1004</order_id>
+      <customer_id>C004</customer_id>
+      <order_type>DineIn</order_type>
+      <table_id>4</table_id>
+      <items>
+        <item>
+          <name>Truffle Mushroom Risotto</name>
+          <price>18.50</price>
+        </item>
+        <item>
+          <name>Creme Brulee</name>
+          <price>8.75</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1005</order_id>
+      <customer_id>C005</customer_id>
+      <order_type>Delivery</order_type>
+      <delivery_address>184 Willow St</delivery_address>
+      <delivery_time>20:05</delivery_time>
+      <items>
+        <item>
+          <name>Spicy Lamb Pita</name>
+          <price>15.75</price>
+        </item>
+        <item>
+          <name>Citrus Shrimp Tacos</name>
+          <price>17.80</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1006</order_id>
+      <customer_id>C006</customer_id>
+      <order_type>Takeaway</order_type>
+      <items>
+        <item>
+          <name>Charred Broccoli Salad</name>
+          <price>11.25</price>
+        </item>
+        <item>
+          <name>Matcha Lemonade</name>
+          <price>6.10</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1007</order_id>
+      <customer_id>C007</customer_id>
+      <order_type>DineIn</order_type>
+      <table_id>7</table_id>
+      <items>
+        <item>
+          <name>Roasted Cauliflower Steak</name>
+          <price>14.50</price>
+        </item>
+        <item>
+          <name>Vanilla Latte</name>
+          <price>5.20</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1008</order_id>
+      <customer_id>C008</customer_id>
+      <order_type>Delivery</order_type>
+      <delivery_address>472 Maple Ave</delivery_address>
+      <delivery_time>18:40</delivery_time>
+      <items>
+        <item>
+          <name>Heritage Burger</name>
+          <price>16.00</price>
+        </item>
+        <item>
+          <name>Garlic Parmesan Fries</name>
+          <price>7.25</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1009</order_id>
+      <customer_id>C009</customer_id>
+      <order_type>Takeaway</order_type>
+      <items>
+        <item>
+          <name>Classic Margherita</name>
+          <price>13.40</price>
+        </item>
+        <item>
+          <name>Truffle Mushroom Risotto</name>
+          <price>18.50</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1010</order_id>
+      <customer_id>C010</customer_id>
+      <order_type>DineIn</order_type>
+      <table_id>10</table_id>
+      <items>
+        <item>
+          <name>Seared Salmon Bowl</name>
+          <price>21.00</price>
+        </item>
+        <item>
+          <name>Creme Brulee</name>
+          <price>8.75</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1011</order_id>
+      <customer_id>C011</customer_id>
+      <order_type>Delivery</order_type>
+      <delivery_address>553 Oak Lane</delivery_address>
+      <delivery_time>21:00</delivery_time>
+      <items>
+        <item>
+          <name>Roasted Cauliflower Steak</name>
+          <price>14.50</price>
+        </item>
+        <item>
+          <name>Vanilla Latte</name>
+          <price>5.20</price>
+        </item>
+      </items>
+    </order>
+    <order>
+      <order_id>O1012</order_id>
+      <customer_id>C012</customer_id>
+      <order_type>Takeaway</order_type>
+      <items>
+        <item>
+          <name>Spicy Lamb Pita</name>
+          <price>15.75</price>
+        </item>
+        <item>
+          <name>Garlic Parmesan Fries</name>
+          <price>7.25</price>
+        </item>
+      </items>
+    </order>
+  </orders>
+</restaurant_data>

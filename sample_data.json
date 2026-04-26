@@ -1,0 +1,165 @@
+{
+  "customers": [
+    {"customer_id": "C001", "name": "Ariana Wells", "contact": "555-0147"},
+    {"customer_id": "C002", "name": "Leo Patel", "contact": "555-0289"},
+    {"customer_id": "C003", "name": "Sofia Garcia", "contact": "555-0361"},
+    {"customer_id": "C004", "name": "Noah Bennett", "contact": "555-0432"},
+    {"customer_id": "C005", "name": "Maya Thompson", "contact": "555-0510"},
+    {"customer_id": "C006", "name": "Ethan Carter", "contact": "555-0673"},
+    {"customer_id": "C007", "name": "Luna Morris", "contact": "555-0788"},
+    {"customer_id": "C008", "name": "Milo Reyes", "contact": "555-0844"},
+    {"customer_id": "C009", "name": "Zoe Franklin", "contact": "555-0912"},
+    {"customer_id": "C010", "name": "Jasper Young", "contact": "555-1057"},
+    {"customer_id": "C011", "name": "Nora Hughes", "contact": "555-1168"},
+    {"customer_id": "C012", "name": "Owen Price", "contact": "555-1239"}
+  ],
+  "tables": [
+    {"table_id": 1, "capacity": 4, "is_available": true},
+    {"table_id": 2, "capacity": 4, "is_available": false},
+    {"table_id": 3, "capacity": 2, "is_available": true},
+    {"table_id": 4, "capacity": 6, "is_available": false},
+    {"table_id": 5, "capacity": 2, "is_available": true},
+    {"table_id": 6, "capacity": 4, "is_available": true},
+    {"table_id": 7, "capacity": 4, "is_available": false},
+    {"table_id": 8, "capacity": 8, "is_available": true},
+    {"table_id": 9, "capacity": 2, "is_available": true},
+    {"table_id": 10, "capacity": 6, "is_available": false}
+  ],
+  "menu_items": [
+    {"name": "Truffle Mushroom Risotto", "price": 18.50},
+    {"name": "Seared Salmon Bowl", "price": 21.00},
+    {"name": "Spicy Lamb Pita", "price": 15.75},
+    {"name": "Charred Broccoli Salad", "price": 11.25},
+    {"name": "Roasted Cauliflower Steak", "price": 14.50},
+    {"name": "Creme Brulee", "price": 8.75},
+    {"name": "Heritage Burger", "price": 16.00},
+    {"name": "Classic Margherita", "price": 13.40},
+    {"name": "Garlic Parmesan Fries", "price": 7.25},
+    {"name": "Citrus Shrimp Tacos", "price": 17.80},
+    {"name": "Vanilla Latte", "price": 5.20},
+    {"name": "Matcha Lemonade", "price": 6.10}
+  ],
+  "orders": [
+    {
+      "order_id": "O1001",
+      "customer_id": "C001",
+      "order_type": "DineIn",
+      "table_id": 2,
+      "items": [
+        {"name": "Heritage Burger", "price": 16.00},
+        {"name": "Garlic Parmesan Fries", "price": 7.25},
+        {"name": "Vanilla Latte", "price": 5.20}
+      ]
+    },
+    {
+      "order_id": "O1002",
+      "customer_id": "C002",
+      "order_type": "Delivery",
+      "delivery_address": "932 Harbor Way",
+      "delivery_time": "19:15",
+      "items": [
+        {"name": "Seared Salmon Bowl", "price": 21.00},
+        {"name": "Citrus Shrimp Tacos", "price": 17.80}
+      ]
+    },
+    {
+      "order_id": "O1003",
+      "customer_id": "C003",
+      "order_type": "Takeaway",
+      "items": [
+        {"name": "Classic Margherita", "price": 13.40},
+        {"name": "Matcha Lemonade", "price": 6.10}
+      ]
+    },
+    {
+      "order_id": "O1004",
+      "customer_id": "C004",
+      "order_type": "DineIn",
+      "table_id": 4,
+      "items": [
+        {"name": "Truffle Mushroom Risotto", "price": 18.50},
+        {"name": "Creme Brulee", "price": 8.75}
+      ]
+    },
+    {
+      "order_id": "O1005",
+      "customer_id": "C005",
+      "order_type": "Delivery",
+      "delivery_address": "184 Willow St",
+      "delivery_time": "20:05",
+      "items": [
+        {"name": "Spicy Lamb Pita", "price": 15.75},
+        {"name": "Citrus Shrimp Tacos", "price": 17.80}
+      ]
+    },
+    {
+      "order_id": "O1006",
+      "customer_id": "C006",
+      "order_type": "Takeaway",
+      "items": [
+        {"name": "Charred Broccoli Salad", "price": 11.25},
+        {"name": "Matcha Lemonade", "price": 6.10}
+      ]
+    },
+    {
+      "order_id": "O1007",
+      "customer_id": "C007",
+      "order_type": "DineIn",
+      "table_id": 7,
+      "items": [
+        {"name": "Roasted Cauliflower Steak", "price": 14.50},
+        {"name": "Vanilla Latte", "price": 5.20}
+      ]
+    },
+    {
+      "order_id": "O1008",
+      "customer_id": "C008",
+      "order_type": "Delivery",
+      "delivery_address": "472 Maple Ave",
+      "delivery_time": "18:40",
+      "items": [
+        {"name": "Heritage Burger", "price": 16.00},
+        {"name": "Garlic Parmesan Fries", "price": 7.25}
+      ]
+    },
+    {
+      "order_id": "O1009",
+      "customer_id": "C009",
+      "order_type": "Takeaway",
+      "items": [
+        {"name": "Classic Margherita", "price": 13.40},
+        {"name": "Truffle Mushroom Risotto", "price": 18.50}
+      ]
+    },
+    {
+      "order_id": "O1010",
+      "customer_id": "C010",
+      "order_type": "DineIn",
+      "table_id": 10,
+      "items": [
+        {"name": "Seared Salmon Bowl", "price": 21.00},
+        {"name": "Creme Brulee", "price": 8.75}
+      ]
+    },
+    {
+      "order_id": "O1011",
+      "customer_id": "C011",
+      "order_type": "Delivery",
+      "delivery_address": "553 Oak Lane",
+      "delivery_time": "21:00",
+      "items": [
+        {"name": "Roasted Cauliflower Steak", "price": 14.50},
+        {"name": "Vanilla Latte", "price": 5.20}
+      ]
+    },
+    {
+      "order_id": "O1012",
+      "customer_id": "C012",
+      "order_type": "Takeaway",
+      "items": [
+        {"name": "Spicy Lamb Pita", "price": 15.75},
+        {"name": "Garlic Parmesan Fries", "price": 7.25}
+      ]
+    }
+  ]
+}
